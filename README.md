@@ -2,7 +2,7 @@
 My first repository
 
 # **My Favorite Series: *Stranger Things***
-
+![](https://i2.res.24o.it/images2010/S24/Documenti/2025/10/30/Immagini/Ritagli/stranger-things-5-almanacco-U61171305711acW-1440x752@IlSole24Ore-Web.jpg?r=1170x507)
 ---
 
 ## **Overview**
