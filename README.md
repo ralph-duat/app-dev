@@ -3,8 +3,6 @@ My first repository
 
 # **My Favorite Series: *Stranger Things***
 
-https://upload.wikimedia.org/wikipedia/en/f/f7/Stranger_Things_season_4.jpg
-
 ---
 
 ## **Overview**
@@ -34,6 +32,4 @@ It premiered on **Netflix** in **2016** and quickly became a global phenomenon.
 
 ---
 
-## **Links**
-- [ttps://www.netflix.com/title/80057281
-- [IMDb Page](https://www.imdb.com/title/tt4574334**Commit Message Example**
+
